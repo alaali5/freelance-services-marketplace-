@@ -1,0 +1,291 @@
+[29-Jan-2026 18:49:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:97
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 97
+[29-Jan-2026 18:49:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:97
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 97
+[29-Jan-2026 18:56:45 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:97
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 97
+[29-Jan-2026 18:57:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:97
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 97
+[29-Jan-2026 18:57:57 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:97
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 97
+[29-Jan-2026 18:57:57 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:97
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 97
+[29-Jan-2026 18:57:57 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:97
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 97
+[29-Jan-2026 18:57:57 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:97
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 97
+[29-Jan-2026 18:57:57 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:97
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 97
+[29-Jan-2026 18:57:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:97
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 97
+[29-Jan-2026 18:57:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:97
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 97
+[29-Jan-2026 18:59:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:97
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 97
+[29-Jan-2026 19:00:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strtolower() in /home/web1221192/public_html/webprojects/1221192/login.php:65
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/login.php on line 65
+[29-Jan-2026 19:01:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strtolower() in /home/web1221192/public_html/webprojects/1221192/login.php:65
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/login.php on line 65
+[29-Jan-2026 19:02:16 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:97
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 97
+[29-Jan-2026 19:02:17 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:97
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 97
+[29-Jan-2026 19:02:18 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:97
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 97
+[29-Jan-2026 19:03:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:97
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 97
+[29-Jan-2026 19:04:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strtolower() in /home/web1221192/public_html/webprojects/1221192/login.php:65
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/login.php on line 65
+[29-Jan-2026 19:05:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strtolower() in /home/web1221192/public_html/webprojects/1221192/login.php:65
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/login.php on line 65
+[29-Jan-2026 19:09:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:97
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 97
+[29-Jan-2026 19:16:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:97
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 97
+[29-Jan-2026 19:16:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strtolower() in /home/web1221192/public_html/webprojects/1221192/login.php:65
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/login.php on line 65
+[29-Jan-2026 19:21:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:97
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 97
+[30-Jan-2026 12:26:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:97
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 97
+[30-Jan-2026 12:26:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:97
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 97
+[30-Jan-2026 12:26:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:97
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 97
+[30-Jan-2026 13:01:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:97
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 97
+[30-Jan-2026 13:01:39 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:97
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 97
+[30-Jan-2026 13:01:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:97
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 97
+[30-Jan-2026 13:01:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:97
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 97
+[30-Jan-2026 13:02:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:97
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 97
+[30-Jan-2026 13:05:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:97
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 97
+[30-Jan-2026 13:09:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:97
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 97
+[30-Jan-2026 13:14:18 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:129
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 129
+[30-Jan-2026 13:14:19 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:129
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 129
+[30-Jan-2026 13:14:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:129
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 129
+[30-Jan-2026 13:14:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:129
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 129
+[30-Jan-2026 13:14:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:129
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 129
+[30-Jan-2026 13:14:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:129
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 129
+[30-Jan-2026 13:14:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:129
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 129
+[30-Jan-2026 13:14:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:129
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 129
+[30-Jan-2026 13:18:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:129
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 129
+[30-Jan-2026 13:18:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:129
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 129
+[30-Jan-2026 13:18:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:129
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 129
+[30-Jan-2026 13:18:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:129
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 129
+[30-Jan-2026 13:18:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:129
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 129
+[30-Jan-2026 13:18:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:129
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 129
+[30-Jan-2026 13:18:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:129
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 129
+[30-Jan-2026 13:18:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strlen() in /home/web1221192/public_html/webprojects/1221192/create-service.php:37
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/create-service.php on line 37
+[30-Jan-2026 14:48:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strlen() in /home/web1221192/public_html/webprojects/1221192/create-service.php:37
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/create-service.php on line 37
+[30-Jan-2026 14:57:34 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/web1221192/public_html/webprojects/1221192/create-service.php on line 8
+[30-Jan-2026 14:57:34 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/web1221192/public_html/webprojects/1221192/includes/auth.php on line 9
+[30-Jan-2026 14:57:34 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/web1221192/public_html/webprojects/1221192/__err.php:1) in /home/web1221192/public_html/webprojects/1221192/create-service.php on line 12
+[30-Jan-2026 15:01:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strlen() in /home/web1221192/public_html/webprojects/1221192/create-service.php:37
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/create-service.php on line 37
+[30-Jan-2026 15:26:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strlen() in /home/web1221192/public_html/webprojects/1221192/create-service.php:37
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/create-service.php on line 37
+[30-Jan-2026 15:26:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strlen() in /home/web1221192/public_html/webprojects/1221192/create-service.php:37
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/create-service.php on line 37
+[30-Jan-2026 15:26:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:129
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 129
+[30-Jan-2026 15:26:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strlen() in /home/web1221192/public_html/webprojects/1221192/create-service.php:37
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/create-service.php on line 37
+[30-Jan-2026 15:32:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strlen() in /home/web1221192/public_html/webprojects/1221192/create-service.php:37
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/create-service.php on line 37
+[30-Jan-2026 15:38:57 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strlen() in /home/web1221192/public_html/webprojects/1221192/create-service.php:37
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/create-service.php on line 37
+[30-Jan-2026 15:45:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strlen() in /home/web1221192/public_html/webprojects/1221192/create-service.php:39
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/create-service.php on line 39
+[30-Jan-2026 15:53:36 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:129
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 129
+[30-Jan-2026 16:27:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:131
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 131
+[30-Jan-2026 16:31:02 UTC] PHP Fatal error:  strict_types declaration must be the very first statement in the script in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 4
+[30-Jan-2026 16:31:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:131
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 131
+[30-Jan-2026 16:31:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mb_strimwidth() in /home/web1221192/public_html/webprojects/1221192/browse-services.php:133
+Stack trace:
+#0 {main}
+  thrown in /home/web1221192/public_html/webprojects/1221192/browse-services.php on line 133
+[30-Jan-2026 17:13:40 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY093]: Invalid parameter number in /home/web1221192/public_html/webprojects/std1221192/browse-services.php:38
+Stack trace:
+#0 /home/web1221192/public_html/webprojects/std1221192/browse-services.php(38): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/web1221192/public_html/webprojects/std1221192/browse-services.php on line 38
+[30-Jan-2026 17:21:45 UTC] PHP Fatal error:  Uncaught TypeError: e(): Argument #1 ($value) must be of type ?string, int given, called in /home/web1221192/public_html/webprojects/std1221192/browse-services.php on line 80 and defined in /home/web1221192/public_html/webprojects/std1221192/includes/functions.php:5
+Stack trace:
+#0 /home/web1221192/public_html/webprojects/std1221192/browse-services.php(80): e(1)
+#1 {main}
+  thrown in /home/web1221192/public_html/webprojects/std1221192/includes/functions.php on line 5
+[30-Jan-2026 17:21:48 UTC] PHP Fatal error:  Uncaught TypeError: e(): Argument #1 ($value) must be of type ?string, int given, called in /home/web1221192/public_html/webprojects/std1221192/browse-services.php on line 80 and defined in /home/web1221192/public_html/webprojects/std1221192/includes/functions.php:5
+Stack trace:
+#0 /home/web1221192/public_html/webprojects/std1221192/browse-services.php(80): e(1)
+#1 {main}
+  thrown in /home/web1221192/public_html/webprojects/std1221192/includes/functions.php on line 5
+[30-Jan-2026 17:21:51 UTC] PHP Fatal error:  Uncaught TypeError: e(): Argument #1 ($value) must be of type ?string, int given, called in /home/web1221192/public_html/webprojects/std1221192/browse-services.php on line 80 and defined in /home/web1221192/public_html/webprojects/std1221192/includes/functions.php:5
+Stack trace:
+#0 /home/web1221192/public_html/webprojects/std1221192/browse-services.php(80): e(1)
+#1 {main}
+  thrown in /home/web1221192/public_html/webprojects/std1221192/includes/functions.php on line 5
+[30-Jan-2026 17:21:51 UTC] PHP Fatal error:  Uncaught TypeError: e(): Argument #1 ($value) must be of type ?string, int given, called in /home/web1221192/public_html/webprojects/std1221192/browse-services.php on line 80 and defined in /home/web1221192/public_html/webprojects/std1221192/includes/functions.php:5
+Stack trace:
+#0 /home/web1221192/public_html/webprojects/std1221192/browse-services.php(80): e(1)
+#1 {main}
+  thrown in /home/web1221192/public_html/webprojects/std1221192/includes/functions.php on line 5
+[30-Jan-2026 17:21:52 UTC] PHP Fatal error:  Uncaught TypeError: e(): Argument #1 ($value) must be of type ?string, int given, called in /home/web1221192/public_html/webprojects/std1221192/browse-services.php on line 80 and defined in /home/web1221192/public_html/webprojects/std1221192/includes/functions.php:5
+Stack trace:
+#0 /home/web1221192/public_html/webprojects/std1221192/browse-services.php(80): e(1)
+#1 {main}
+  thrown in /home/web1221192/public_html/webprojects/std1221192/includes/functions.php on line 5
+[30-Jan-2026 17:22:37 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY093]: Invalid parameter number in /home/web1221192/public_html/webprojects/std1221192/browse-services.php:38
+Stack trace:
+#0 /home/web1221192/public_html/webprojects/std1221192/browse-services.php(38): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/web1221192/public_html/webprojects/std1221192/browse-services.php on line 38
